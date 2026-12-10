@@ -1,0 +1,3 @@
+enrollment_id,student_name,email,course,fee_paid,status
+103,Ravi,ravi@example.com,FastAPI,10000,Cancelled
+105,Ananth,raman.racharla@gmail.com,Python,10000,Active
