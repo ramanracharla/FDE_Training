@@ -1,0 +1,50 @@
+[
+  {
+    "invoice_id": "INV-102",
+    "vendor_name": "XYZ Corp",
+    "amount": "142500",
+    "status": "PENDING",
+    "address": {
+      "street": "456 Oak Ave",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "90210"
+    }
+  },
+  {
+    "invoice_id": "INV-103",
+    "vendor_name": "ABC Ltd",
+    "amount": "550000",
+    "status": "PAID",
+    "address": {
+      "street": "123 Pine St",
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "94105"
+    }
+  },
+  {
+    "invoice_id": "INV-104",
+    "vendor_name": "Delta Ltd",
+    "amount": "25000",
+    "status": "PENDING",
+    "address": {
+      "street": "789 Cedar Rd",
+      "city": "San Diego",
+      "state": "CA",
+      "zip": "92101"
+    }
+  },
+  {
+    "invoice_id": "INV-105",
+    "vendor_name": "New Vendor",
+    "amount": "35000",
+    "status": "PENDING",
+    "address": {
+      "street": "9 Market St",
+      "city": "Oakland",
+      "state": "CA",
+      "zip": "94607"
+    }
+  }
+]
