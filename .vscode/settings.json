@@ -1,9 +1,10 @@
 {
     "python-envs.defaultEnvManager": "ms-python.python:venv",
-    "python.defaultInterpreterPath": "${workspaceFolder}/fde-week2/fde-week2-assginments/invoice_api/.venv/Scripts/python.exe",
+    "python.defaultInterpreterPath": "${workspaceFolder}/fde-week2/venv/Scripts/python.exe",
+    "python.terminal.activateEnvironment": true,
     "python-envs.pythonProjects": [
         {
-            "path": "fde-week2/fde-week2-assginments/invoice_api",
+            "path": "fde-week2",
             "envManager": "ms-python.python:venv",
             "packageManager": "ms-python.python:pip"
         }
